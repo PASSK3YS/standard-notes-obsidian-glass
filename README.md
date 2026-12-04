@@ -2,7 +2,7 @@
 
 > **Experimental theme.** Appearance may change as the theme evolves or as Standard Notes updates its interface.
 
-A charcoal theme with smoked-violet desktop menus, softly lit edges, and a violet accent that follows focus between panes. The editor has a solid reading surface.
+A charcoal theme with smoked-violet desktop menus, softly lit edges, and violet keyboard focus indicators. The editor has a solid reading surface.
 
 ## Install
 
