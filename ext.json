@@ -1,0 +1,18 @@
+{
+  "identifier": "net.colfer.kieran.standardnotesobsidianglass",
+  "name": "Standard Notes Obsidian Glass",
+  "content_type": "SN|Theme",
+  "area": "themes",
+  "version": "0.1.0",
+  "description": "Charcoal surfaces, smoked-violet menus, and a soft violet focus highlight.",
+  "url": "https://cdn.jsdelivr.net/gh/PASSK3YS/standard-notes-obsidian-glass@main/src/main.css",
+  "latest_url": "https://cdn.jsdelivr.net/gh/PASSK3YS/standard-notes-obsidian-glass@main/ext.json",
+  "download_url": "https://github.com/PASSK3YS/standard-notes-obsidian-glass/archive/refs/heads/main.zip",
+  "marketing_url": "https://github.com/PASSK3YS/standard-notes-obsidian-glass",
+  "dock_icon": {
+    "type": "circle",
+    "background_color": "#12111a",
+    "foreground_color": "#c4adff",
+    "border_color": "#60527c"
+  }
+}
