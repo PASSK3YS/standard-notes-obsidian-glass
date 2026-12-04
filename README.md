@@ -1,4 +1,4 @@
-# Standard Notes Obsidian Glass
+# Obsidian Glass
 
 > **Experimental theme.** Appearance may change as the theme evolves or as Standard Notes updates its interface.
 
