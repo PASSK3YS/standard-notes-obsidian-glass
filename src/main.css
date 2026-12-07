@@ -65,6 +65,11 @@
   border-bottom-color: #3e354e;
 }
 
+/* Match the plain-text editor and its side margins at every line width. */
+#editor-content:has(textarea#note-text-editor) {
+  --editor-pane-background-color: var(--sn-stylekit-editor-background-color);
+}
+
 #navigation .tag.selected {
   box-shadow: inset 2px 0 0 var(--obsidian-violet);
 }
