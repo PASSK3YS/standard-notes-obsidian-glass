@@ -9,7 +9,7 @@ A charcoal theme with smoked-violet desktop menus, softly lit edges, and violet 
 In Standard Notes, open **Preferences → Plugins → Install Custom Plugin** and paste this URL:
 
 ```text
-https://cdn.jsdelivr.net/gh/PASSK3YS/standard-notes-obsidian-glass@main/ext.json
+https://kieran.colfer.net/standard-notes-obsidian-glass/ext.json
 ```
 
 ## License
